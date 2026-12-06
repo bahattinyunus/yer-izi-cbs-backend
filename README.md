@@ -148,3 +148,7 @@ yer-izi-cbs-backend/
   <i>"Precision in location, excellence in architecture."</i><br>
   <b>Yer-İzi CBS Project © 2026</b>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
